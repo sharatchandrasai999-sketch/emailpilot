@@ -1,6 +1,6 @@
 # emailpilot
 
-[![CI](https://github.com/sharatchandrasai999-sketch/emailpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/emailpilot/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/emailpilot)
+[![CI](https://github.com/sharatchandrasai999-sketch/emailpilot/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/emailpilot/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/emailpilot)
 
 A tiny email-triage agent: it reads a JSONL file of emails, sorts each one
 into **urgent / important / fyi / spam**, writes the triaged emails back out
